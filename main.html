@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo App</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo App</h1>
+
+    <div class="input__text">
+      <input type="text" class="input" placeholder="Enter task...">
+      <button class="Add__btn">Add</button>
+    </div>
+
+    <div class="task__list"></div>
+
+    <div class="stats">
+      <p class="completed-count">Completed: 0</p>
+      <p class="uncompleted-count">Uncompleted: 0</p>
+    </div>
+  </div>
+
+  <script src="main.js">
+   /*  const input = document.querySelector('.input')
+    const addBtn = document.querySelector('.Add-btn')
+    const taskList = document.querySelector('.task-list')
+
+    const completedCount = document.querySelector('.completed-count')
+    const uncompletedCount = document.querySelector('.uncompleted-count')
+
+    window.addEventListener('DOMContentLoaded', loadTasks)
+
+    // ADD TASK
+    addBtn.addEventListener('click', () => {
+
+      if(input.value.trim() === '') return
+
+      createTask(input.value, false)
+
+      input.value = ''
+
+      saveTasks()
+    })
+
+    // CREATE TASK
+    function createTask(taskText, checked){
+
+      const task = document.createElement('div')
+      task.classList.add('task')
+
+      task.innerHTML = `
+        <div class="task-left">
+          <input type="checkbox" ${checked ? 'checked' : ''}>
+          <p class="${checked ? 'completed' : ''}">${taskText}</p>
+        </div>
+
+        <button class="delete-btn">Delete</button>
+      `
+
+      const checkbox = task.querySelector('input')
+      const text = task.querySelector('p')
+      const deleteBtn = task.querySelector('.delete-btn')
+
+      // CHECKBOX
+      checkbox.addEventListener('change', () => {
+
+        if(checkbox.checked){
+          text.classList.add('completed')
+        }else{
+          text.classList.remove('completed')
+        }
+
+        saveTasks()
+        updateCounts()
+      })
+
+      // DELETE
+      deleteBtn.addEventListener('click', () => {
+        task.remove()
+
+        saveTasks()
+        updateCounts()
+      })
+
+      taskList.appendChild(task)
+
+      updateCounts()
+    }
+
+    // SAVE TASKS
+    function saveTasks(){
+
+      const tasks = []
+
+      document.querySelectorAll('.task').forEach(task => {
+
+        tasks.push({
+          text: task.querySelector('p').textContent,
+          checked: task.querySelector('input').checked
+        })
+
+      })
+
+      localStorage.setItem('tasks', JSON.stringify(tasks))
+    }
+
+    // LOAD TASKS
+    function loadTasks(){
+
+      const tasks = JSON.parse(localStorage.getItem('tasks')) || []
+
+      tasks.forEach(task => {
+        createTask(task.text, task.checked)
+      })
+    }
+
+    // UPDATE COUNTS
+    function updateCounts(){
+
+      const allTasks = document.querySelectorAll('.task').length
+      const completedTasks = document.querySelectorAll('.task input:checked').length
+
+      completedCount.textContent = `Completed: ${completedTasks}`
+
+      uncompletedCount.textContent =
+      `Uncompleted: ${allTasks - completedTasks}`
+    } */
+  </script>
+
+</body>
+</html>

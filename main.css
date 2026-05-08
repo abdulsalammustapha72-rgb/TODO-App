@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    padding: 20px;
+    box-shadow: 5px 5px 0px #010101;
+    border-radius: 15px;
+}
+
+h1 {
+    margin-top: 0.75rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.input__text {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.input__text input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input__text button {
+    padding: 12px 18px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.task__left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete__btn{
+    border: none;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.stats {
+    margin-top: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
